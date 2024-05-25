@@ -1,7 +1,3 @@
-# TW-CUI-Util - TW-ComfyUI Utility Nodes
-
-Welcome to the wiki for the TW-ComfyUI Utility Nodes!
-
 ## What is TW-CUI?
 
 TW-CUI is a short-name for **T**homas **W**ard **C**omfy**UI**, the namespace of which is reserved on ComfyUI Registry and for all of teward's custom ComfyUI projects that are published for everyone's usage.  There are other repositories of custom ComfyUI nodes NOT intended for public consumption, but all will be under the TW-CUI namespace!
