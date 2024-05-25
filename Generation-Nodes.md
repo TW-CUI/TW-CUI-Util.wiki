@@ -1,6 +1,6 @@
-# Generation Nodes - Usage
+# Usage
 
-The following is a more in-depth explanation of how each Generation node works.
+The following is a more in-depth explanation of each node, its INPUTS, configurable values, and OUTPUTS.
 
 ## Common SDXL Resolutions
 
@@ -12,7 +12,7 @@ This node makes it easy to select width and height for common SDXL model resolut
 
 None
 
-### Editable Parameters
+### Configurable Values
 
  - `dimensions` - A combo-box that allows you to select from the following resolutions (and their orientations, specified for reference to others):
    - 640 x 1536 (Portrait)
