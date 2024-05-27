@@ -32,7 +32,7 @@ None
 
 ## Generation Parameters
 
-![Generation Parameter Node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/e18f8c0e-1933-4028-b467-228e88be592c)
+[Updated Node Image to be provided]
 
 This node combines numerous items together, to allow selection of the model/checkpoint to load, the VAE to load, image width, image height, sampling steps, CFG scale, Sampler to use, Scheduler to use, and the seed to use, as well as select how to handle the seed after generating.
 
@@ -43,8 +43,6 @@ None
 
 ### Configurable Values
 
- - `ckpt_name` - The model/checkpoint filename to use with this workflow.
- - `vae_name` - The VAE filename to use with this workflow.
  - `image_width` - The width of the image (in pixels) to generate. Default is `1024`.
  - `image_height` - The height of the image (in pixels) to generate. Default is `1024`.
  - `sampling_steps` - The number of sampling steps to take. Default is `25`.
@@ -60,9 +58,6 @@ None
 
 ### Outputs
 
- - `MODEL` - `MODEL` datatype, the loaded checkpoint/model.
- - `CLIP` - `CLIP` datatype, the loaded CLIP for the checkpoint/model.
- - `VAE` - `VAE` datatype, the loaded VAE.
  - `LATENT` - `LATENT` datatype, an empty latent image to provide to KSampler, etc. of the specified width and height.
  - `SAMPLER` - `COMBO` datatype, the selected Sampler to use.
  - `SCHEDULER` - `COMBO` datatype, the selected Scheduler to use.
