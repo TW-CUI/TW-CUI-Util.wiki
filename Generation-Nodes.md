@@ -2,6 +2,33 @@
 
 The following is a more in-depth explanation of each node, its INPUTS, configurable values, and OUTPUTS.
 
+## Checkpoint / VAE Loader
+
+![image](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/3e353020-5d77-44ba-b336-990043fbf83e)
+
+This node provides one central space to load MODEL, CLIP, and VAE, and **DOES NOT** make assumptions of which VAE to load. It requires the VAE to be specified.
+
+### Inputs
+
+None
+
+### Configurable Values
+
+All these values are required.
+
+ - `ckpt_name` - The filename of the checkpoint/model to load. Autopopulated with all known checkpoints/models (NOT LoRAs, though) in the models directory.
+ - `vae_name` - The filename of the VAE to load. Autopopulated with all known VAEs in the VAE(s) directory (including TAESD and TAESDXL VAEs).
+
+### Output Values
+
+ - `MODEL` - `MODEL` datatype, the loaded model/checkpoint.
+ - `CLIP` - `CLIP` datatype, the loaded CLIP for the model/checkpoint.
+ - `VAE` - `VAE` datatype, the loaded VAE.
+ - `model_name` - `STRING` datatype, the filename of the loaded model/checkpoint.
+ - `model_hash` - `STRING` datatype, the last 10 characters of the SHA256 hash sum of the model.Calculated automatically if not in known hashes. Returns 'unknown' if we can't open and calculate the VAE for some reason. Known hashes based on full file paths, stored in `(ComfyUI Root)/model_hashes.json`.
+ - `vae_name` - `STRING` datatype, the filename of the loaded VAE.
+ - `vae_hash` - `STRING` datatype, the last 10 characters of the SHA256 hash sum of the VAE. Calculated automatically if not in known hashes. Returns 'unknown' if TAESD/TAESDXL, and 'unknown' if we can't open and calculate the VAE for some reason. Known hashes based on full file paths, stored in `(ComfyUI Root)/vae_hashes.json`.
+
 ## Common SDXL Resolutions
 
 ![Common SDXL Resolutions Node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/da12b280-c907-40ff-9a58-ae1220ce8d2e)
@@ -32,7 +59,7 @@ None
 
 ## Generation Parameters
 
-[Updated Node Image to be provided]
+![Generation Parameters node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/74c2233a-d14c-4dab-8654-3def2bbe0bb9)
 
 This node combines numerous items together, to allow selection of the model/checkpoint to load, the VAE to load, image width, image height, sampling steps, CFG scale, Sampler to use, Scheduler to use, and the seed to use, as well as select how to handle the seed after generating.
 
