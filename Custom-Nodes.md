@@ -24,7 +24,7 @@ Image nodes are nodes that have something to do with output images after VAE dec
 The following are 'image' nodes:
 
  - **Save Image** - A simple save image node that allows you to define a filename format, time format (if you use the time substitution variable in the prefix), and whether to save metadata from ComfyUI (such as the workflow, etc.) into the image.  Only outputs PNG files into the base output directory for ComfyUI.
- - **Save Imave (Advanced)** - Heavily inspired by [giriss/comfy-image-saver](https://github.com/giriss/comfy-image-saver), this is a more advanced node that lets you select the output file type, provide additional metadata from other nodes, decide whether to store metadata in the image at all, provide custom output directories under ComfyUI's base output directory, and other more complicated and advanced functionality when it comes to saving images.
+ - **Save Image (Advanced)** - Heavily inspired by [giriss/comfy-image-saver](https://github.com/giriss/comfy-image-saver), this is a more advanced node that lets you select the output file type, provide additional metadata from other nodes, decide whether to store metadata in the image at all, provide custom output directories under ComfyUI's base output directory, and other more complicated and advanced functionality when it comes to saving images.
 
 ## Utility Nodes
 
