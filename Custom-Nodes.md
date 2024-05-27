@@ -2,8 +2,8 @@
 
 There are three 'categories' of custom nodes provided by this repository:
 
- - 'Generation' nodes
- - 'Image' nodes
+ - 'Generation' nodes (`generation`)
+ - 'Image' nodes (`images`)
  - 'Utility' nodes (`util`)
 
 ## Generation Nodes
@@ -12,8 +12,9 @@ Generation nodes are designed to make it easier to generate images either by pro
 
 The following are 'generation' nodes:
 
+ - **Checkpoint / VAE Loader** - Provides a single place to load the checkpoint/model and VAE, and provides metadata related to them.
  - **Common SDXL Resolutions** - Provides easy selection of common SDXL resolutions known to work with nearly all SDXL models.
- - **Generation Parameters** - An 'all in one' node that provides the selection of model, VAE, and other generation parameters for use in other nodes, or to provide metadata to the 'Save Image (Advanced)' node in this repository.
+ - **Generation Parameters** - An 'all in one' node that provides the selection of generation parameters for use in other nodes, and to provide metadata to the 'Save Image (Advanced)' node in this repository.
  - **Prompts** - A simple two-item node that allows providing the positive and negative prompts to provide to KSampler or otherwise. Provides these both as full strings for metadata usage, and as a `CONDITIONING` item for passing to KSampler or such for the generation conditioning.
 
 ## Image Nodes
@@ -31,7 +32,6 @@ Utility nodes are other nodes that really don't serve any major purpose other th
 
 The following are 'utility' nodes"
 
- - **BOOLEAN Literal** - Allows specifying a BOOLEAN value that can be passed to other nodes.
  - **FLOAT Literal** - Allows specifying a FLOAT value that can be passed to other nodes.
  - **INTEGER Literal** - Allows specifying an INTEGER value that can be passed to other nodes.
  - **STRING Literal** - Allows specifying a non-multiline STRING value that can be passed to other nodes.
