@@ -89,7 +89,7 @@ None
 
 ## Generation Parameters
 
-![Generation Parameters node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/74c2233a-d14c-4dab-8654-3def2bbe0bb9)
+![Generation Parameters node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/869deda8-6148-450c-926f-3596326003a2)
 
 This node combines numerous items together, to allow selection of the model/checkpoint to load, the VAE to load, image width, image height, sampling steps, CFG scale, Sampler to use, Scheduler to use, and the seed to use, as well as select how to handle the seed after generating.
 
@@ -116,8 +116,8 @@ None
 ### Outputs
 
  - `LATENT` - `LATENT` datatype, an empty latent image to provide to KSampler, etc. of the specified width and height.
- - `SAMPLER` - `COMBO` datatype, the selected Sampler to use.
- - `SCHEDULER` - `COMBO` datatype, the selected Scheduler to use.
+ - `sampler_name` - `COMBO` and `STRING` datatypes, the selected Sampler to use.
+ - `SCHEDULER` - `COMBO` and `STRING` datatypes, the selected Scheduler to use.
  - `model_name` - `STRING` datatype, the filename of the selected checkpoint/model.
  - `model_hash` - `STRING` datatype, the last 10 characters of the computed SHA512 sum of the model. Loads from `(ComfyUI root)/model_hashes.json` if present, otherwise is calculated and stored in that file during run.
  - `vae_name` - `STRING` datatype, the filename of the selected VAE.
