@@ -13,6 +13,7 @@ Generation nodes are designed to make it easier to generate images either by pro
 The following are 'generation' nodes:
 
  - **Checkpoint / VAE Loader** - Provides a single place to load the checkpoint/model and VAE, and provides metadata related to them.
+ - **Checkpoint / VAE / LoRA Loader** - Provides a single place to load the checkpoint/model, VAE, and a single LoRA chained to the model, as well as metadata output.
  - **Common SDXL Resolutions** - Provides easy selection of common SDXL resolutions known to work with nearly all SDXL models.
  - **Generation Parameters** - An 'all in one' node that provides the selection of generation parameters for use in other nodes, and to provide metadata to the 'Save Image (Advanced)' node in this repository.
  - **Prompts** - A simple two-item node that allows providing the positive and negative prompts to provide to KSampler or otherwise. Provides these both as full strings for metadata usage, and as a `CONDITIONING` item for passing to KSampler or such for the generation conditioning.
