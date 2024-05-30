@@ -2,23 +2,6 @@
 
 The following is a more in-depth explanation of each node, its INPUTS, configurable values, and OUTPUTS.
 
-## BOOLEAN Literal
-
-[Image To Be Provided]
-
-### Inputs
-
-None
-
-### Configurable Values
-
- - `value` - True/False selector for Boolean value. Default is `False`.
-
-### Outputs
-
- - `BOOL` - `BOOLEAN` datatype, the selected BOOLEAN value.
-
-
 ## FLOAT Literal
 
 ![FLOAT Literal node](https://github.com/TW-CUI/TW-CUI-Util/assets/327952/cf2e30f6-3e5d-4f2e-a6e0-5296855590cc)
